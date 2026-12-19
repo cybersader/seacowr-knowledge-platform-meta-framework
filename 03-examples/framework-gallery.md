@@ -35,7 +35,7 @@ Conventions used in this page:
   - [ACE (Atlas, Calendar, Efforts)](#ace-atlas-calendar-efforts)
   - [STIR (Space, Time, Importance, Relatedness)](#stir-space-time-importance-relatedness)
   - [ARCO (Atlas, Reference, Calendar, Organizer)](#arco-atlas-reference-calendar-organizer)
-  - [e-ACCESS](#e-access-encounters--atlas--calendar--cards--extras--sources--spaces)
+  - [e-ACCESS](#e-access--encounters--atlas--calendar--cards--extras--sources--spaces)
   - [WO(R)C(S) / SEACOW lineage](#worcs--seacow-lineage)
   - [Capture-Work-Output (CWO)](#capture-work-output-cwo)
 - [Hierarchical / numeric / retrieval frameworks](#hierarchical--numeric--retrieval-frameworks)

@@ -84,7 +84,7 @@ Content moves from hot to cold over time. This is a *Work-area* pacing
 discipline — it lives inside the Work component, not as a top-level layer.
 Use it when you have multi-session persistence and want to track maturity.
 The `knowledge-curator` skill (in
-[~/.claude/skills/](https://github.com/cybersader/cybersader-agentic-workflow-and-tech-stack)
+[cybersader/agentic-workflow-and-tech-stack](https://github.com/cybersader/agentic-workflow-and-tech-stack)
 and mirrored at [../02-tools/skills/](../02-tools/skills/)) is the AI-side
 enforcement layer.
 
@@ -197,7 +197,7 @@ self-documenting, and specific enough to grep.
 ```
 project/
 ├── .claude/                    # Meta: how to work on this project
-│   ├── PROJECT_CONTEXT.md      # What is this, who's it for, background
+│   ├── PROJECT_CONTEXT.md      # Optional: background beyond AGENTS.md / CLAUDE.md
 │   ├── KNOWLEDGE_BASE_PHILOSOPHY.md  # This file (or link to global)
 │   └── [project-specific guidance]
 │
@@ -225,11 +225,12 @@ nicely to SEACOW(r): `00-overview` is OUTPUT (what's this for an outsider?),
 
 ### The `.claude/` folder
 
-Every project should have a `.claude/` folder with at minimum a
-`PROJECT_CONTEXT.md` that an agent reads first. Optional but recommended:
-`RESEARCH_SOURCES.md`, `CONVENTIONS.md`, `CURRENT_STATUS.md`. The folder is
-**the first thing an agent reads** when starting work — it provides the
-meta-context needed to work effectively.
+Use the existing entry artifact first, such as `AGENTS.md` or `CLAUDE.md`:
+it is **the first thing an agent reads** when starting work and provides the
+meta-context needed to work effectively. A `.claude/PROJECT_CONTEXT.md` is
+optional, for projects with no entry artifact or with more background than
+the entry file should carry. `RESEARCH_SOURCES.md`, `CONVENTIONS.md` and
+`CURRENT_STATUS.md` are optional too.
 
 ### Anti-patterns
 

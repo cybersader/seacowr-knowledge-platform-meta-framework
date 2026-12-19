@@ -97,7 +97,7 @@ I propose a structure tailored to YOUR context, explaining:
 
 With your approval, I create:
 
-**Always created:**
+**Created only on request** (assistant setup is optional; an existing project may need no new files):
 - `AGENTS.md` — universal agent instructions (works with 20+ tools).
 - `CLAUDE.md` — project context with skill references.
 

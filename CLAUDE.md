@@ -1,5 +1,5 @@
 ---
-skills: seacow-conventions, knowledge-curator, obsidian-markdown
+skills: seacow-conventions
 ---
 
 # CLAUDE.md
@@ -7,15 +7,16 @@ skills: seacow-conventions, knowledge-curator, obsidian-markdown
 Claude Code-specific instructions for this repo. Inherits everything in
 [AGENTS.md](AGENTS.md) — read that first.
 
-## Skills auto-loaded for this project
+## Skills for this project
 
-- `seacow-conventions` — apply the SEACOW(r) lens when asked "where should X go?" or "is this structure consistent?"
-- `knowledge-curator` — temperature-gradient placement (this repo runs cooled-only by design; flag drafts that don't belong on `main`)
-- `obsidian-markdown` — for frontmatter and wikilink-to-markdown conversion during migration
+- `seacow-conventions` (ships with this repo, preloaded) — apply the SEACOW(r) lens when asked "where should X go?" or "is this structure consistent?"
+- `knowledge-curator` (optional, not shipped) — temperature-gradient placement (this repo runs cooled-only by design; flag drafts that don't belong on `main`)
+- `obsidian-markdown` (optional, not shipped) — for frontmatter and wikilink-to-markdown conversion during migration
 
-The user-level versions live in `~/.claude/skills/`. Public copies (scrubbed)
-live at [02-tools/skills/](02-tools/skills/) and are intended to be readable by
-anyone visiting the repo.
+Only `seacow-conventions` is guaranteed: its thin pointer is in
+`.claude/skills/` and its public body is at [02-tools/skills/](02-tools/skills/).
+The optional skills help only if you've installed them yourself; nothing here
+depends on them.
 
 ## Public scaffold (in this repo)
 

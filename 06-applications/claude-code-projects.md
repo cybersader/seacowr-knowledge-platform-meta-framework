@@ -23,14 +23,20 @@ surrounding repo.
 
 ## Mapping SEACOW(r) → Claude Code
 
-| Component | Claude Code primitives |
-|---|---|
-| **System** | The `.claude/` folder itself; settings.json hooks; the skills/agents/commands runtime |
-| **Entity** | The user, the AI agents (Claude, Cursor, etc.), the project's downstream readers |
-| **Capture** | Plans (`~/.claude/plans/`); session logs; raw exploration outputs |
-| **Work** | The project's source code + KB; in-progress design docs; staged plans |
-| **Output** | Documentation; published code; READMEs; user-facing artifacts |
-| **relation** | CLAUDE.md routing notes; cross-links between KB files; skill ↔ agent references |
+| Component | Question on resume | Where the answer lives |
+|---|---|---|
+| **System** | Which rules and tools govern this? | Entry instructions (`AGENTS.md`, `CLAUDE.md`) and harness settings |
+| **Entity** | Who is it for, who may read it, who decides? | The owner, the lead session, workers, other projects and public readers, each with different read rights |
+| **Capture** | Where did it enter? | An inbox and a dated daily log |
+| **Work** | What is active, and with what evidence? | One file per active task carrying five fields (outcome owed, last verified result, governing decision, dependencies, next step), plus research notes and handoffs |
+| **Output** | What is settled, and for whom? | Memory for future sessions, patterns, principles and published derivatives |
+| **relation** | What does it depend on, and what must be refreshed? | Index files, dependency pointers, descriptions and supersession links |
+
+Load it in layers, for humans and agents alike:
+
+- **L0, always loaded (one screen at most):** the entry instructions, this map and the names of active task files.
+- **L1, on attach:** the active task file's five fields; **L2, on demand:** only the passages its dependency pointers name.
+- **L3, evidence:** logs, transcripts and external sources, read to verify and never pasted forward.
 
 ## Two-level structure: user-level vs project-level
 
@@ -76,10 +82,14 @@ else stays.
 
 ## Multi-session persistence
 
-Long-lived projects often add a `knowledge-base/` folder with the
+Long-lived projects need somewhere to put the Capture, Work and Output
+locations from the map above. Start with whatever the project already has.
+One option is a `knowledge-base/` folder with numbered zones that follow the
 [temperature gradient](../01-framework/design-principles.md#7-the-temperature-gradient-when-used)
-(00-inbox / 01-working / 02-learnings / 03-reference / 04-archive). The
-`knowledge-curator` skill nudges the AI to respect the gradient.
+(00-inbox, 01-working, 02-learnings, 03-reference, 04-archive). Temperature
+paces content through Capture, Work and Output; it doesn't replace them. A
+skill such as `knowledge-curator` can nudge the AI to respect whichever
+layout you choose.
 
 This repo deliberately *omits* the gradient for v0.1.0 — see [README.md § Conventions](../README.md#conventions).
 
